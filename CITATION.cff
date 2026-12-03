@@ -3,11 +3,12 @@ message: "Medlib has no archived release yet. If you use results from Medlib, pl
 title: "Medlib: a Lean 4 library of machine-checked results from medicine"
 abstract: >-
   Medlib collects Lean 4 formalizations of results used in medicine (radiation oncology,
-  diagnosis and evidence-based medicine, pharmacokinetics). Every theorem has a complete proof
+  pharmacokinetics, epidemiology and statistics). Every theorem has a complete proof
   and depends only on the axioms propext, Classical.choice and Quot.sound. It currently
   contains d2cc-lean (summing per-fraction D2cc in brachytherapy) and repeated-dosing-lean
   (accumulation and steady state in repeated drug dosing).
 type: software
+repository-code: "https://github.com/medlib-lean/medlib"
 authors:
   - family-names: Ogawa
     given-names: Takashi

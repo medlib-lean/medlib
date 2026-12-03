@@ -60,7 +60,7 @@ To use Medlib from another Lake project, add to its `lakefile.toml`:
 ```toml
 [[require]]
 name = "medlib"
-git = "https://github.com/takashi-ogawa-md/medlib"
+git = "https://github.com/medlib-lean/medlib"
 rev = "main"   # better: a fixed commit
 ```
 
