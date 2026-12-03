@@ -8,5 +8,12 @@ name = "d2cc-lean"
 git = "https://github.com/takashi-ogawa-md/d2cc-lean"
 rev = "491360f8bf6b86e7ebf16c2bc13044154d1f6699"
 
+# repeated-dosing-lean (Zenodo DOI 10.5281/zenodo.24707475) is used as it is, pinned to the
+# commit of its v1.0.0 release. It is never edited from here. It brings in Mathlib.
+[[require]]
+name = "repeated-dosing-lean"
+git = "https://github.com/takashi-ogawa-md/repeated-dosing-lean"
+rev = "cd581c3457ff7bb27c7aa8c856f1b37a629e2f52"
+
 [[lean_lib]]
 name = "Medlib"

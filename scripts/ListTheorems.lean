@@ -6,7 +6,7 @@ import Medlib
 Run with `lake env lean scripts/ListTheorems.lean`.
 
 Prints, one per line, the name of every theorem that comes from a module of Medlib or of one of
-the libraries it collects (module name starting with `Medlib` or `D2cc`). The CI turns this list
+the libraries it collects (module name starting with `Medlib`, `D2cc` or `RepeatedDosing`). The CI turns this list
 into `#print axioms` commands (`scripts/check_axioms.py`).
 
 As a second, independent check, the command below also asks the kernel's axiom collector about each
@@ -18,7 +18,7 @@ open Lean Elab Command in
 run_cmd do
   let env ← getEnv
   let allowed : List Name := [``propext, ``Classical.choice, ``Quot.sound]
-  let roots : List Name := [`Medlib, `D2cc]
+  let roots : List Name := [`Medlib, `D2cc, `RepeatedDosing]
   let mut names : Array Name := #[]
   let mut bad : Array (Name × Array Name) := #[]
   for (name, info) in env.constants.map₁.toList do

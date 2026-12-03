@@ -1,4 +1,5 @@
 import D2cc
+import RepeatedDosing
 
 /-!
 # Medlib
@@ -24,7 +25,13 @@ Dose calculation and dose-response models (e.g. the linear-quadratic model).
 
 ### Pharmacokinetics
 Drug concentration models (compartment models, repeated dosing).
-* Planned. Nothing yet.
+* `RepeatedDosing` (package `repeated-dosing-lean`, Zenodo DOI 10.5281/zenodo.24707475):
+  accumulation and steady state in repeated intravenous bolus dosing (one-compartment model,
+  linear elimination), derived from the superposition of single doses: rise of peaks and troughs
+  to steady state, fraction of steady state after n doses (independent of the dose), the
+  accumulation factor 1/(1 - e^(-kτ)), the loading dose, the peak-to-trough ratio, dose changes;
+  also constant-rate infusion and, as a contrast, Michaelis-Menten elimination.
+  Namespaces `RepeatedDosing` and `RepeatedDosing.Witnesses`.
 
 ### Epidemiology and statistics
 Diagnostic accuracy (sensitivity, specificity, Bayes' theorem), evidence-based medicine,
