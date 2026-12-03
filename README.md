@@ -17,8 +17,11 @@ later (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 | Field | Library | What it proves | Archived version |
 |---|---|---|---|
 | Radiation oncology | [`d2cc-lean`](https://github.com/takashi-ogawa-md/d2cc-lean) (`import D2cc`) | When adding per-fraction D2cc / M2cc gives a conservative estimate of the cumulative organ-at-risk dose in image-guided brachytherapy (voxel model) | [10.5281/zenodo.24688210](https://doi.org/10.5281/zenodo.24688210) |
-| Diagnosis and evidence-based medicine | — | planned | — |
-| Pharmacokinetics | — | planned | — |
+| Pharmacokinetics | — | planned (compartment models, repeated dosing) | — |
+| Epidemiology and statistics | — | planned (diagnostic accuracy, evidence-based medicine, epidemic models such as SIR) | — |
+
+Only fields where mathematics is central are listed. A new field gets its own row once it has
+at least one checked result.
 
 Collected libraries are used unchanged, as Lake dependencies pinned to a fixed commit
 (`d2cc-lean`: commit `491360f`, its v1.0.0 release). Their own repositories and DOIs stay the
