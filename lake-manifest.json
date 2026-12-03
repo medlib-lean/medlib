@@ -1,0 +1,16 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"url": "https://github.com/takashi-ogawa-md/d2cc-lean",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "491360f8bf6b86e7ebf16c2bc13044154d1f6699",
+   "name": "«d2cc-lean»",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "491360f8bf6b86e7ebf16c2bc13044154d1f6699",
+   "inherited": false,
+   "configFile": "lakefile.toml"}],
+ "name": "medlib",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
