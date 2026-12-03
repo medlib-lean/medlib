@@ -1,5 +1,6 @@
 import D2cc
 import RepeatedDosing
+import LQ
 
 /-!
 # Medlib
@@ -22,6 +23,12 @@ Dose calculation and dose-response models (e.g. the linear-quadratic model).
   when summing per-fraction D2cc / M2cc gives a conservative estimate of the cumulative
   organ-at-risk dose in image-guided brachytherapy (voxel model).
   Namespaces `D2cc` and `D2cc.Witnesses`.
+* `LQ` (package `lq-model-lean`, Zenodo DOI 10.5281/zenodo.24781626):
+  the arithmetic of the linear-quadratic model without time factors: BED and EQD2,
+  conversion between fractionation schedules, dependence on α/β, cumulative and fixed-fraction
+  schedules, therapeutic ratio, hotspots in hypofractionation, and recovering α/β from two
+  isoeffective schedules.
+  Namespaces `LQ` and `LQ.Witnesses`.
 
 ### Pharmacokinetics
 Drug concentration models (compartment models, repeated dosing).

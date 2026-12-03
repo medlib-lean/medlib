@@ -15,5 +15,12 @@ name = "repeated-dosing-lean"
 git = "https://github.com/takashi-ogawa-md/repeated-dosing-lean"
 rev = "cd581c3457ff7bb27c7aa8c856f1b37a629e2f52"
 
+# lq-model-lean (Zenodo DOI 10.5281/zenodo.24781626) is used as it is, pinned to the
+# commit of its v1.0.0 release. It is never edited from here.
+[[require]]
+name = "lq-model-lean"
+git = "https://github.com/takashi-ogawa-md/lq-model-lean"
+rev = "a651f28076321d92d25067089924b00c0089ec1f"
+
 [[lean_lib]]
 name = "Medlib"

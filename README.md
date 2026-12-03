@@ -17,6 +17,7 @@ later (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 | Field | Library | What it proves | Archived version |
 |---|---|---|---|
 | Radiation oncology | [`d2cc-lean`](https://github.com/takashi-ogawa-md/d2cc-lean) (`import D2cc`) | When adding per-fraction D2cc / M2cc gives a conservative estimate of the cumulative organ-at-risk dose in image-guided brachytherapy (voxel model) | [10.5281/zenodo.24688210](https://doi.org/10.5281/zenodo.24688210) |
+| Radiation oncology | [`lq-model-lean`](https://github.com/takashi-ogawa-md/lq-model-lean) (`import LQ`) | Arithmetic of the linear-quadratic model without time factors: BED and EQD2, converting between fractionation schedules, dependence on α/β, cumulative and fixed-fraction schedules, therapeutic ratio, hotspots in hypofractionation, recovering α/β from two isoeffective schedules | [10.5281/zenodo.24781626](https://doi.org/10.5281/zenodo.24781626) |
 | Pharmacokinetics | [`repeated-dosing-lean`](https://github.com/takashi-ogawa-md/repeated-dosing-lean) (`import RepeatedDosing`) | Accumulation and steady state in repeated intravenous bolus dosing (one-compartment model, linear elimination): peaks and troughs rising to steady state, fraction of steady state after n doses, accumulation factor, loading dose, peak-to-trough ratio, dose changes; also constant-rate infusion and Michaelis–Menten elimination | [10.5281/zenodo.24707475](https://doi.org/10.5281/zenodo.24707475) |
 | Epidemiology and statistics | — | planned (diagnostic accuracy, evidence-based medicine, epidemic models such as SIR) | — |
 
@@ -25,7 +26,7 @@ at least one checked result.
 
 Collected libraries are used unchanged, as Lake dependencies pinned to a fixed commit
 (`d2cc-lean`: commit `491360f`, its v1.0.0 release; `repeated-dosing-lean`: commit `cd581c3`,
-its v1.0.0 release). Their own repositories and DOIs stay the
+its v1.0.0 release; `lq-model-lean`: commit `a651f28`, its v1.0.0 release). Their own repositories and DOIs stay the
 reference for what was published.
 
 ## Standard
@@ -47,7 +48,7 @@ about values reported by any particular treatment planning or clinical software.
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version is fixed by `lean-toolchain`,
-currently `leanprover/lean4:v4.36.0`). Medlib depends on Mathlib through `repeated-dosing-lean`;
+currently `leanprover/lean4:v4.36.0`). Medlib depends on Mathlib through `repeated-dosing-lean` and `lq-model-lean`;
 download Mathlib's prebuilt files first instead of compiling it:
 
 ```sh
@@ -72,15 +73,17 @@ Medlib itself has no archived release yet. Please cite the library whose results
   (v1.0.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.24688210
 - Ogawa, T. *repeated-dosing-lean: Machine-checked proofs on accumulation and steady state in
   repeated drug dosing* (v1.0.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.24707475
+- Ogawa, T. *lq-model-lean: Machine-checked proofs on the arithmetic of the linear-quadratic model
+  in radiotherapy* (v1.0.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.24781626
 
 See also [CITATION.cff](CITATION.cff).
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Collected libraries keep their own licenses (`d2cc-lean`: MIT; `repeated-dosing-lean`: MIT).
+MIT, see [LICENSE](LICENSE). Collected libraries keep their own licenses (`d2cc-lean`: MIT; `repeated-dosing-lean`: MIT; `lq-model-lean`: MIT).
 
 ---
 
 （日本語の要約）Medlib は医学の結果を Lean 4 で証明して集めるライブラリです。今は Takashi Ogawa の個人のライブラリで、
-既存の d2cc-lean と repeated-dosing-lean をそのまま（コミット固定の依存として）読み込んでいます。水準は sorry なし・公理は
+既存の d2cc-lean・repeated-dosing-lean・lq-model-lean をそのまま（コミット固定の依存として）読み込んでいます。水準は sorry なし・公理は
 propext / Classical.choice / Quot.sound のみで、GitHub Actions で毎回確かめます。

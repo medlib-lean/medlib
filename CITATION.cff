@@ -5,7 +5,8 @@ abstract: >-
   Medlib collects Lean 4 formalizations of results used in medicine (radiation oncology,
   pharmacokinetics, epidemiology and statistics). Every theorem has a complete proof
   and depends only on the axioms propext, Classical.choice and Quot.sound. It currently
-  contains d2cc-lean (summing per-fraction D2cc in brachytherapy) and repeated-dosing-lean
+  contains d2cc-lean (summing per-fraction D2cc in brachytherapy), lq-model-lean (the
+  arithmetic of the linear-quadratic model in radiotherapy) and repeated-dosing-lean
   (accumulation and steady state in repeated drug dosing).
 type: software
 repository-code: "https://github.com/medlib-lean/medlib"
@@ -41,3 +42,13 @@ references:
     doi: 10.5281/zenodo.24707475
     date-released: 2026-12-01
     repository-code: "https://github.com/takashi-ogawa-md/repeated-dosing-lean"
+  - type: software
+    title: "lq-model-lean: Machine-checked proofs on the arithmetic of the linear-quadratic model in radiotherapy"
+    authors:
+      - family-names: Ogawa
+        given-names: Takashi
+        orcid: "https://orcid.org/0009-0001-4735-889X"
+    version: 1.0.0
+    doi: 10.5281/zenodo.24781626
+    date-released: 2026-12-03
+    repository-code: "https://github.com/takashi-ogawa-md/lq-model-lean"
