@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build, no sorry, axiom check
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Lean (elan) and build
+        uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          build: true
+
+      - name: Show lake-manifest.json
+        run: cat lake-manifest.json
+
+      - name: Build log has no "declaration uses sorry" warning
+        run: |
+          lake build 2>&1 | tee build.log
+          if grep -nE "declaration uses ['\`]sorry['\`]" build.log; then
+            echo "::error::a declaration uses sorry"
+            exit 1
+          fi
+
+      - name: No sorry/admit in the Lean sources (Medlib and collected libraries)
+        run: |
+          python3 scripts/check_sorry.py Medlib.lean scripts .lake/packages/d2cc-lean/D2cc.lean .lake/packages/d2cc-lean/D2cc
+          if [ -d Medlib ]; then python3 scripts/check_sorry.py Medlib; fi
+
+      - name: Axiom check (#print axioms of every theorem)
+        run: |
+          lake env lean scripts/ListTheorems.lean > theorems.txt
+          echo "theorems: $(wc -l < theorems.txt)"
+          python3 scripts/check_axioms.py make theorems.txt .lake/axiom_audit.lean
+          lake env lean .lake/axiom_audit.lean > axioms.txt 2>&1
+          head -n 5 axioms.txt
+          python3 scripts/check_axioms.py check theorems.txt axioms.txt
+
+      - name: Upload check outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: checks
+          path: |
+            lake-manifest.json
+            build.log
+            theorems.txt
+            axioms.txt
+          if-no-files-found: ignore
