@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Medlib has no archived release yet. If you use results from Medlib, please cite the library they come from (see references)."
+title: "Medlib: a Lean 4 library of machine-checked results from medicine"
+abstract: >-
+  Medlib collects Lean 4 formalizations of results used in medicine (radiation oncology,
+  diagnosis and evidence-based medicine, pharmacokinetics). Every theorem has a complete proof
+  and depends only on the axioms propext, Classical.choice and Quot.sound. It currently
+  contains d2cc-lean (summing per-fraction D2cc in brachytherapy).
+type: software
+authors:
+  - family-names: Ogawa
+    given-names: Takashi
+    orcid: "https://orcid.org/0009-0001-4735-889X"
+license: MIT
+keywords:
+  - medicine
+  - radiation oncology
+  - Lean 4
+  - formal verification
+references:
+  - type: software
+    title: "d2cc-lean: Machine-checked proofs on summing per-fraction D2cc in brachytherapy"
+    authors:
+      - family-names: Ogawa
+        given-names: Takashi
+        orcid: "https://orcid.org/0009-0001-4735-889X"
+    version: 1.0.0
+    doi: 10.5281/zenodo.24688210
+    date-released: 2026-12-01
+    repository-code: "https://github.com/takashi-ogawa-md/d2cc-lean"

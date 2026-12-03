@@ -1,0 +1,12 @@
+name = "medlib"
+defaultTargets = ["Medlib"]
+
+# d2cc-lean (Zenodo DOI 10.5281/zenodo.24688210) is used as it is, pinned to the
+# commit of its v1.0.0 release. It is never edited from here.
+[[require]]
+name = "d2cc-lean"
+git = "https://github.com/takashi-ogawa-md/d2cc-lean"
+rev = "491360f8bf6b86e7ebf16c2bc13044154d1f6699"
+
+[[lean_lib]]
+name = "Medlib"

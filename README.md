@@ -1,0 +1,78 @@
+# Medlib
+
+Medlib is a Lean 4 library of machine-checked results from medicine.
+It aims to be for medicine what [Mathlib](https://github.com/leanprover-community/mathlib4) is for
+mathematics, and what Physlib and CSLib are for physics and computer science: one place where
+precise statements used in clinical work (dose accumulation, diagnostic test accuracy,
+pharmacokinetics, ...) are stated in Lean and proved, so that they can be reused and cited.
+
+**Status:** early. Medlib is currently the personal library of Takashi Ogawa (radiation oncologist).
+It collects his published Lean developments as they are; contributions from others will be opened
+later (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+
+## What is in it
+
+`import Medlib` brings in everything below.
+
+| Field | Library | What it proves | Archived version |
+|---|---|---|---|
+| Radiation oncology | [`d2cc-lean`](https://github.com/takashi-ogawa-md/d2cc-lean) (`import D2cc`) | When adding per-fraction D2cc / M2cc gives a conservative estimate of the cumulative organ-at-risk dose in image-guided brachytherapy (voxel model) | [10.5281/zenodo.24688210](https://doi.org/10.5281/zenodo.24688210) |
+| Diagnosis and evidence-based medicine | — | planned | — |
+| Pharmacokinetics | — | planned | — |
+
+Collected libraries are used unchanged, as Lake dependencies pinned to a fixed commit
+(`d2cc-lean`: commit `491360f`, its v1.0.0 release). Their own repositories and DOIs stay the
+reference for what was published.
+
+## Standard
+
+Every theorem in Medlib, including those of the collected libraries, must meet this standard:
+
+- complete proofs only: no `sorry`, no `admit`;
+- each theorem depends on at most the axioms `propext`, `Classical.choice` and `Quot.sound`
+  (so no `sorryAx`, no `Lean.ofReduceBool` from `native_decide`, no added axioms).
+
+Continuous integration (GitHub Actions, [`.github/workflows/ci.yml`](.github/workflows/ci.yml))
+checks this on every push: it builds the library, scans the Lean sources for `sorry`/`admit`,
+lists every theorem (`scripts/ListTheorems.lean`), runs `#print axioms` on each of them and fails
+if any answer contains another axiom (`scripts/check_axioms.py`).
+
+All statements are about mathematical models. They are not clinical guidance, and they say nothing
+about values reported by any particular treatment planning or clinical software.
+
+## Building
+
+Requires [elan](https://github.com/leanprover/elan) (the Lean version is fixed by `lean-toolchain`,
+currently `leanprover/lean4:v4.36.0`). Medlib does not depend on Mathlib.
+
+```sh
+lake build
+```
+
+To use Medlib from another Lake project, add to its `lakefile.toml`:
+
+```toml
+[[require]]
+name = "medlib"
+git = "https://github.com/takashi-ogawa-md/medlib"
+rev = "main"   # better: a fixed commit
+```
+
+## Citing
+
+Medlib itself has no archived release yet. Please cite the library whose results you use:
+
+- Ogawa, T. *d2cc-lean: Machine-checked proofs on summing per-fraction D2cc in brachytherapy*
+  (v1.0.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.24688210
+
+See also [CITATION.cff](CITATION.cff).
+
+## License
+
+MIT, see [LICENSE](LICENSE). Collected libraries keep their own licenses (`d2cc-lean`: MIT).
+
+---
+
+（日本語の要約）Medlib は医学の結果を Lean 4 で証明して集めるライブラリです。今は Takashi Ogawa の個人のライブラリで、
+既存の d2cc-lean をそのまま（コミット固定の依存として）読み込んでいます。水準は sorry なし・公理は
+propext / Classical.choice / Quot.sound のみで、GitHub Actions で毎回確かめます。
