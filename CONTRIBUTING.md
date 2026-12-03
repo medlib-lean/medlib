@@ -2,8 +2,8 @@
 
 Thank you for your interest.
 
-Medlib is currently the personal library of Takashi Ogawa, and **pull requests are not accepted
-yet**: the process for outside contributions (review, naming conventions, how medical claims are
+Medlib is maintained by Takashi Ogawa, and all current content is his. **Pull requests are not
+accepted yet**: the process for outside contributions (review, naming conventions, how medical claims are
 checked) is still being prepared.
 
 **Issues are welcome**, for example:

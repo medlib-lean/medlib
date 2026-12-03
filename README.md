@@ -6,9 +6,10 @@ mathematics, and what Physlib and CSLib are for physics and computer science: on
 precise statements used in clinical work (dose accumulation, diagnostic test accuracy,
 pharmacokinetics, ...) are stated in Lean and proved, so that they can be reused and cited.
 
-**Status:** early. Medlib is currently the personal library of Takashi Ogawa (radiation oncologist).
-It collects his published Lean developments as they are; contributions from others will be opened
-later (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+**Status:** early. Medlib is maintained by Takashi Ogawa (radiation oncologist), and all current
+content is his: it collects his published Lean developments as they are. Issues and discussion are
+welcome; a process for outside contributions (review, naming, how medical claims are sourced) is
+being prepared (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## What is in it
 
@@ -84,6 +85,6 @@ MIT, see [LICENSE](LICENSE). Collected libraries keep their own licenses (`d2cc-
 
 ---
 
-（日本語の要約）Medlib は医学の結果を Lean 4 で証明して集めるライブラリです。今は Takashi Ogawa の個人のライブラリで、
+（日本語の要約）Medlib は医学の結果を Lean 4 で証明して集めるライブラリです。今は Takashi Ogawa（放射線治療医）が管理し、中身はすべて本人のものです。イシューや議論は歓迎で、外からの寄稿の手順は準備中です。
 既存の d2cc-lean・repeated-dosing-lean・lq-model-lean をそのまま（コミット固定の依存として）読み込んでいます。水準は sorry なし・公理は
 propext / Classical.choice / Quot.sound のみで、GitHub Actions で毎回確かめます。
