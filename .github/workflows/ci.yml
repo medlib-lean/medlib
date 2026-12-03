@@ -37,7 +37,7 @@ jobs:
 
       - name: No sorry/admit in the Lean sources (Medlib and collected libraries)
         run: |
-          python3 scripts/check_sorry.py Medlib.lean scripts .lake/packages/d2cc-lean/D2cc.lean .lake/packages/d2cc-lean/D2cc
+          python3 scripts/check_sorry.py Medlib.lean scripts .lake/packages/d2cc-lean/D2cc.lean .lake/packages/d2cc-lean/D2cc .lake/packages/repeated-dosing-lean/RepeatedDosing.lean .lake/packages/repeated-dosing-lean/RepeatedDosing
           if [ -d Medlib ]; then python3 scripts/check_sorry.py Medlib; fi
 
       - name: Axiom check (#print axioms of every theorem)
