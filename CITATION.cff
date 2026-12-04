@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Medlib has no archived release yet. If you use results from Medlib, please cite the library they come from (see references)."
+message: "If you use Medlib, please cite it as below. When you use particular results, please also cite the library they come from (see references)."
 title: "Medlib: a Lean 4 library of machine-checked results from medicine"
 abstract: >-
   Medlib collects Lean 4 formalizations of results used in medicine (radiation oncology,
@@ -9,6 +9,9 @@ abstract: >-
   arithmetic of the linear-quadratic model in radiotherapy) and repeated-dosing-lean
   (accumulation and steady state in repeated drug dosing).
 type: software
+version: 0.1.0
+doi: 10.5281/zenodo.24827286
+date-released: 2026-12-04
 repository-code: "https://github.com/medlib-lean/medlib"
 authors:
   - family-names: Ogawa

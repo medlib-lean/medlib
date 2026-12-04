@@ -93,7 +93,12 @@ fails, axiom-checked in continuous integration, and archived with a DOI for each
 
 ## Citing
 
-Medlib itself has no archived release yet. Please cite the library whose results you use:
+To cite Medlib as a whole:
+
+- Ogawa, T. *Medlib: a Lean 4 library of machine-checked results from medicine* (v0.1.0).
+  Zenodo, 2026. https://doi.org/10.5281/zenodo.24827286
+
+When you use particular results, please also cite the library they come from:
 
 - Ogawa, T. *d2cc-lean: Machine-checked proofs on summing per-fraction D2cc in brachytherapy*
   (v1.0.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.24688210
