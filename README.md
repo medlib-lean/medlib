@@ -1,5 +1,7 @@
 # Medlib
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24827285.svg)](https://doi.org/10.5281/zenodo.24827285)
+
 Medlib is a Lean 4 library of machine-checked results from medicine.
 It aims to be for medicine what [Mathlib](https://github.com/leanprover-community/mathlib4) is for
 mathematics, and what Physlib and CSLib are for physics and computer science: one place where
