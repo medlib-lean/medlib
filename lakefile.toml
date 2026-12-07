@@ -22,5 +22,12 @@ name = "lq-model-lean"
 git = "https://github.com/takashi-ogawa-md/lq-model-lean"
 rev = "a651f28076321d92d25067089924b00c0089ec1f"
 
+# diagnostic-tests-lean (Zenodo DOI 10.5281/zenodo.24943269) is used as it is, pinned to the
+# commit of its v0.1.0 release. It is never edited from here.
+[[require]]
+name = "diagnostic-tests-lean"
+git = "https://github.com/takashi-ogawa-md/diagnostic-tests-lean"
+rev = "5a2b7c44af8c7f6a8a225870b996863957b6ce2a"
+
 [[lean_lib]]
 name = "Medlib"

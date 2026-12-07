@@ -1,6 +1,7 @@
 import D2cc
 import RepeatedDosing
 import LQ
+import DiagTest
 
 /-!
 # Medlib
@@ -43,5 +44,11 @@ Drug concentration models (compartment models, repeated dosing).
 ### Epidemiology and statistics
 Diagnostic accuracy (sensitivity, specificity, Bayes' theorem), evidence-based medicine,
 and epidemic models (e.g. SIR).
-* Planned. Nothing yet.
+* `DiagTest` (package `diagnostic-tests-lean`, Zenodo DOI 10.5281/zenodo.24943269):
+  the arithmetic of binary diagnostic tests with prevalence, sensitivity and specificity as
+  real numbers: predictive values, likelihood ratios and Bayes' theorem in odds form,
+  combining two tests in series or in parallel (dependence through covariances, sharp Fréchet
+  bounds), the post-test probability after two positive results and the true likelihood ratio
+  of "both positive", and treatment and testing thresholds with net benefit.
+  Namespaces `DiagTest` and `DiagTest.Witnesses`.
 -/

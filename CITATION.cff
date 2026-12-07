@@ -6,8 +6,9 @@ abstract: >-
   pharmacokinetics, epidemiology and statistics). Every theorem has a complete proof
   and depends only on the axioms propext, Classical.choice and Quot.sound. It currently
   contains d2cc-lean (summing per-fraction D2cc in brachytherapy), lq-model-lean (the
-  arithmetic of the linear-quadratic model in radiotherapy) and repeated-dosing-lean
-  (accumulation and steady state in repeated drug dosing).
+  arithmetic of the linear-quadratic model in radiotherapy), repeated-dosing-lean
+  (accumulation and steady state in repeated drug dosing) and diagnostic-tests-lean (the
+  arithmetic of binary diagnostic tests).
 type: software
 version: 0.1.0
 doi: 10.5281/zenodo.24827286
@@ -55,3 +56,13 @@ references:
     doi: 10.5281/zenodo.24781626
     date-released: 2026-12-03
     repository-code: "https://github.com/takashi-ogawa-md/lq-model-lean"
+  - type: software
+    title: "diagnostic-tests-lean: Machine-checked proofs on the arithmetic of binary diagnostic tests"
+    authors:
+      - family-names: Ogawa
+        given-names: Takashi
+        orcid: "https://orcid.org/0009-0001-4735-889X"
+    version: 0.1.0
+    doi: 10.5281/zenodo.24943269
+    date-released: 2026-12-08
+    repository-code: "https://github.com/takashi-ogawa-md/diagnostic-tests-lean"
