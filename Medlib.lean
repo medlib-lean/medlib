@@ -2,6 +2,7 @@ import D2cc
 import RepeatedDosing
 import LQ
 import DiagTest
+import LQExt
 
 /-!
 # Medlib
@@ -30,6 +31,13 @@ Dose calculation and dose-response models (e.g. the linear-quadratic model).
   schedules, therapeutic ratio, hotspots in hypofractionation, and recovering α/β from two
   isoeffective schedules.
   Namespaces `LQ` and `LQ.Witnesses`.
+* `LQExt` (package `lq-extensions-lean`, Zenodo DOI 10.5281/zenodo.25169697):
+  extensions of the linear-quadratic model built on `LQ`: the ratio of the acute LQ secant slope
+  to the low-dose slope (a simplified DDREF-type factor), the α/β back-calculated from two
+  schedules when α varies between patients compared with the weighted mean α/β, bounds and
+  limits of LQ-type RBE with a closed-form condition for RBE ≤ 1.1 in the McNamara model, and the
+  difference between the LQ and the tangent-matched LQ-L BED.
+  Namespace `LQExt`.
 
 ### Pharmacokinetics
 Drug concentration models (compartment models, repeated dosing).

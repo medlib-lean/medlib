@@ -29,5 +29,13 @@ name = "diagnostic-tests-lean"
 git = "https://github.com/takashi-ogawa-md/diagnostic-tests-lean"
 rev = "5a2b7c44af8c7f6a8a225870b996863957b6ce2a"
 
+# lq-extensions-lean (Zenodo DOI 10.5281/zenodo.25169697) is used as it is, pinned to the
+# commit of its v0.1.0 release. It is never edited from here. Its own lakefile expects
+# lq-model-lean at ../lq-model; here Lake uses the lq-model-lean pinned above instead.
+[[require]]
+name = "lq-extensions-lean"
+git = "https://github.com/takashi-ogawa-md/lq-extensions-lean"
+rev = "5ab8450f430cae5db62261b4f6114602991f3b96"
+
 [[lean_lib]]
 name = "Medlib"
