@@ -12,9 +12,9 @@ abstract: >-
   (accumulation and steady state in repeated drug dosing) and diagnostic-tests-lean (the
   arithmetic of binary diagnostic tests).
 type: software
-version: 0.1.0
-doi: 10.5281/zenodo.24827286
-date-released: 2026-12-03
+version: 0.2.0
+doi: 10.5281/zenodo.24961327
+date-released: 2026-12-15
 repository-code: "https://github.com/medlib-lean/medlib"
 authors:
   - family-names: Ogawa
@@ -25,6 +25,8 @@ keywords:
   - medicine
   - radiation oncology
   - pharmacokinetics
+  - epidemiology
+  - diagnostic tests
   - Lean 4
   - formal verification
 references:

@@ -99,8 +99,16 @@ fails, axiom-checked in continuous integration, and archived with a DOI for each
 
 To cite Medlib as a whole:
 
-- Ogawa, T. *Medlib: a Lean 4 library of machine-checked results from medicine* (v0.1.0).
-  Zenodo, 2026. https://doi.org/10.5281/zenodo.24827286
+- Ogawa, T. *Medlib: a Lean 4 library of machine-checked results from medicine* (v0.2.0).
+  Zenodo, 2026. https://doi.org/10.5281/zenodo.24961327
+
+To cite whichever version is the latest, use the DOI for all versions,
+https://doi.org/10.5281/zenodo.24827285 (the badge above).
+
+| Version | Adds | DOI |
+|---|---|---|
+| 0.2.0 | `diagnostic-tests-lean` (epidemiology and statistics), `lq-extensions-lean` (extensions of the linear-quadratic model) | [10.5281/zenodo.24961327](https://doi.org/10.5281/zenodo.24961327) |
+| 0.1.0 | `d2cc-lean`, `lq-model-lean`, `repeated-dosing-lean` | [10.5281/zenodo.24827286](https://doi.org/10.5281/zenodo.24827286) |
 
 When you use particular results, please also cite the library they come from:
 
