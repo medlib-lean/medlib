@@ -7,7 +7,8 @@ abstract: >-
   and depends only on the axioms propext, Classical.choice and Quot.sound. It currently
   contains d2cc-lean (summing per-fraction D2cc in brachytherapy), lq-model-lean (the
   arithmetic of the linear-quadratic model in radiotherapy), lq-extensions-lean (extensions of
-  the linear-quadratic model: DDREF-type slopes, α/β spread between patients, LQ-type RBE and
+  the linear-quadratic model: a simplified DDREF-type factor without dose rate, α/β spread
+  between patients, LQ-type RBE and
   LQ-L), repeated-dosing-lean
   (accumulation and steady state in repeated drug dosing) and diagnostic-tests-lean (the
   arithmetic of binary diagnostic tests).

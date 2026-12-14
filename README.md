@@ -43,9 +43,10 @@ Every theorem in Medlib, including those of the collected libraries, must meet t
   (so no `sorryAx`, no `Lean.ofReduceBool` from `native_decide`, no added axioms).
 
 Continuous integration (GitHub Actions, [`.github/workflows/ci.yml`](.github/workflows/ci.yml))
-checks this on every push: it builds the library, scans the Lean sources for `sorry`/`admit`,
-lists every theorem (`scripts/ListTheorems.lean`), runs `#print axioms` on each of them and fails
-if any answer contains another axiom (`scripts/check_axioms.py`).
+checks this on every push by building the library, scanning the Lean sources for `sorry`/`admit`,
+listing every theorem with a non-internal name (`scripts/ListTheorems.lean`) and running
+`#print axioms` on each listed theorem. It fails if any answer contains another axiom
+(`scripts/check_axioms.py`).
 
 All statements are about mathematical models. They are not clinical guidance, and they say nothing
 about values reported by any particular treatment planning or clinical software.
@@ -94,11 +95,13 @@ is limited to work with a paper, a preprint or an archived release, and is not e
   (https://arxiv.org/abs/2605.02474); a paper relating variant growth rates to reproduction
   numbers that reports a Lean check (code not public, https://arxiv.org/abs/2605.30382).
 - **General-purpose libraries with medical content.** *ATLAS*, a Lean 4 library built by LLM
-  agents (preprint, https://arxiv.org/abs/2605.29955), has since November 2026 also received files
-  on models in biology and medicine (https://github.com/facebookresearch/atlas-lean). Where these
-  overlap with Medlib (repeated dosing, predictive values, LQ fractionation), ATLAS formalizes the
-  underlying model equations, while Medlib states clinical rules derived from them, with
-  counterexamples.
+  agents (preprint, https://arxiv.org/abs/2605.29955), has since late October 2026 also received
+  files on models in biology and medicine (https://github.com/facebookresearch/atlas-lean): an SIR
+  epidemic model in late October 2026, and pharmacokinetics and diagnostic tests from November
+  2026. Some of these overlap with Medlib (repeated dosing, predictive values, LQ fractionation). The emphasis differs: ATLAS proves, for example,
+  optimal LQ fractionation schedules under dose bounds, which Medlib does not treat, while Medlib
+  collects rules that clinicians apply, such as loading doses, how PPV depends on prevalence and
+  conversions between fractionation schedules.
 
 Medlib differs in scope rather than in kind: its results are general theorems over the real
 numbers, each stated with all of its hypotheses, with counterexamples where a common assumption
@@ -111,8 +114,9 @@ To cite Medlib as a whole:
 - Ogawa, T. *Medlib: a Lean 4 library of machine-checked results from medicine* (v0.2.0).
   Zenodo, 2026. https://doi.org/10.5281/zenodo.24961327
 
-To cite whichever version is the latest, use the DOI for all versions,
-https://doi.org/10.5281/zenodo.24827285 (the badge above).
+To cite Medlib without specifying a version, use the concept DOI,
+https://doi.org/10.5281/zenodo.24827285 (the badge above), which resolves to the latest published
+version.
 
 | Version | Adds | DOI |
 |---|---|---|

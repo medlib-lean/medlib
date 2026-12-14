@@ -6,7 +6,10 @@ import Medlib
 Run with `lake env lean scripts/ListTheorems.lean`.
 
 Prints, one per line, the name of every theorem that comes from a module of Medlib or of one of
-the libraries it collects (module name starting with `Medlib`, `D2cc`, `RepeatedDosing`, `LQ`, `DiagTest` or `LQExt`). The CI turns this list
+the libraries it collects (module name starting with `Medlib`, `D2cc`, `RepeatedDosing`, `LQ`, `DiagTest` or `LQExt`),
+except declarations with internal names (`Name.isInternal`, a name component starting with `_`,
+e.g. `private` lemmas and `_proof_N` auxiliary lemmas), which are skipped; generated equation
+lemmas such as `.eq_1` are listed. The CI turns this list
 into `#print axioms` commands (`scripts/check_axioms.py`).
 
 As a second, independent check, the command below also asks the kernel's axiom collector about each
