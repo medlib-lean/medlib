@@ -79,6 +79,9 @@ is limited to work with a paper, a preprint or an archived release, and is not e
 - **Clinical guidelines.** *When the Specification Is the Risk* (NeurIPS 2026) formalizes oncology
   guideline rules and finds quantifier errors in most of them (code not public).
   https://neurips.cc/virtual/2026/171512
+- **Care plans.** *MedLean* checks oncology care plans against guidelines encoded as rules; its 23
+  Lean 4 theorems concern the verifier rather than clinical quantities (preprint).
+  https://arxiv.org/abs/2612.06157
 - **Clinical prediction.** `airway-sparse-lean` proves properties of a logistic model that
   predicts difficult videolaryngoscopic intubation from airway ultrasound, in Lean 4
   (medRxiv preprint). https://doi.org/10.5281/zenodo.22143665
@@ -90,6 +93,12 @@ is limited to work with a paper, a preprint or an archived release, and is not e
 - **Epidemiology.** An SIR epidemic model verified in Isabelle
   (https://arxiv.org/abs/2605.02474); a paper relating variant growth rates to reproduction
   numbers that reports a Lean check (code not public, https://arxiv.org/abs/2605.30382).
+- **General-purpose libraries with medical content.** *ATLAS*, a Lean 4 library built by LLM
+  agents (preprint, https://arxiv.org/abs/2605.29955), has since November 2026 also received files
+  on models in biology and medicine (https://github.com/facebookresearch/atlas-lean). Where these
+  overlap with Medlib (repeated dosing, predictive values, LQ fractionation), ATLAS formalizes the
+  underlying model equations, while Medlib states clinical rules derived from them, with
+  counterexamples.
 
 Medlib differs in scope rather than in kind: its results are general theorems over the real
 numbers, each stated with all of its hypotheses, with counterexamples where a common assumption
